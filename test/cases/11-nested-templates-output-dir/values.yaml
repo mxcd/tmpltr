@@ -1,0 +1,8 @@
+name: my-app
+environment: production
+app:
+  name: backend-service
+  port: 8080
+service:
+  name: api-gateway
+  replicas: 3

@@ -1,0 +1,2 @@
+Hello, {{ .Values.name }}!
+Welcome to {{ .Values.place }}.

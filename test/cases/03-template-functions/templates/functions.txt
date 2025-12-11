@@ -1,0 +1,43 @@
+Testing Template Functions
+==========================
+
+String Functions:
+- upper: {{ upper .Values.text }}
+- lower: {{ lower .Values.text }}
+- trim: "{{ trim .Values.paddedText }}"
+- trimPrefix: {{ trimPrefix "Hello " .Values.greeting }}
+- trimSuffix: {{ trimSuffix "!" .Values.greeting }}
+- replace: {{ replace " " "_" .Values.text }}
+- quote: {{ quote .Values.text }}
+- squote: {{ squote .Values.text }}
+
+Default Function:
+- default with value: {{ default "fallback" .Values.text }}
+- default without value: {{ default "fallback" .Values.missing }}
+- default with empty: {{ default "fallback" .Values.emptyString }}
+
+Conditional Functions:
+- ternary true: {{ ternary "yes" "no" .Values.enabled }}
+- ternary false: {{ ternary "yes" "no" .Values.disabled }}
+- empty string: {{ empty .Values.emptyString }}
+- empty list: {{ empty .Values.emptyList }}
+- empty map: {{ empty .Values.emptyMap }}
+- not empty: {{ empty .Values.text }}
+
+List Functions:
+- first: {{ first .Values.items }}
+- last: {{ last .Values.items }}
+- join: {{ join ", " .Values.items }}
+
+Dict Functions:
+- get: {{ get .Values.config "key1" }}
+- hasKey exists: {{ hasKey .Values.config "key1" }}
+- hasKey missing: {{ hasKey .Values.config "missing" }}
+
+Type Conversion:
+- toString: {{ toString .Values.number }}
+- toInt from string: {{ toInt .Values.numberString }}
+- toInt from float: {{ toInt .Values.floatNumber }}
+- toBool true: {{ toBool .Values.boolTrue }}
+- toBool false: {{ toBool .Values.boolFalse }}
+- toBool string: {{ toBool .Values.boolString }}

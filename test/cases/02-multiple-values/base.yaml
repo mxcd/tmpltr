@@ -1,0 +1,9 @@
+app:
+  name: myapp
+  namespace: default
+  replicas: 1
+  image: nginx
+  tag: latest
+resources:
+  memory: 128Mi
+  cpu: 100m

@@ -1,0 +1,4 @@
+environment: {{ .Values.environment }}
+region: {{ .Values.region }}
+replicas: {{ .Values.replicas }}
+debug: {{ .Values.debug }}

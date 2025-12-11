@@ -1,0 +1,4 @@
+type: error
+expectError: true
+flags:
+  - "--manifest=nonexistent-manifest.yaml"

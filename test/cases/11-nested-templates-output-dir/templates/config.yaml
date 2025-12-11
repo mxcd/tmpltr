@@ -1,0 +1,3 @@
+# Root level config
+name: {{ .Values.name }}
+environment: {{ .Values.environment }}

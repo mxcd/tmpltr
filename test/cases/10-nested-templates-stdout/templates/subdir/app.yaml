@@ -1,0 +1,4 @@
+# Application config
+app:
+  name: {{ .Values.app.name }}
+  port: {{ .Values.app.port }}

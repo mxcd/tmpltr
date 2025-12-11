@@ -1,0 +1,5 @@
+values:
+  - values.yaml
+renderings:
+  - template: template.yaml
+    output: output.yaml

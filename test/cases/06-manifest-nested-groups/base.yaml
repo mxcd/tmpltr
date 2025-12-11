@@ -1,0 +1,4 @@
+environment: default
+region: us-east-1
+replicas: 1
+debug: false

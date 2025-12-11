@@ -1,0 +1,5 @@
+app:
+  replicas: 3
+  tag: v1.2.0
+resources:
+  memory: 256Mi

@@ -1,0 +1,43 @@
+Testing Template Functions
+==========================
+
+String Functions:
+- upper: HELLO WORLD
+- lower: hello world
+- trim: "spaced"
+- trimPrefix: Hello
+- trimSuffix: !
+- replace: Hello_World
+- quote: "Hello World"
+- squote: 'Hello World'
+
+Default Function:
+- default with value: Hello World
+- default without value: fallback
+- default with empty: fallback
+
+Conditional Functions:
+- ternary true: yes
+- ternary false: no
+- empty string: true
+- empty list: true
+- empty map: true
+- not empty: false
+
+List Functions:
+- first: apple
+- last: cherry
+- join: apple, banana, cherry
+
+Dict Functions:
+- get: value1
+- hasKey exists: true
+- hasKey missing: false
+
+Type Conversion:
+- toString: 42
+- toInt from string: 123
+- toInt from float: 3
+- toBool true: true
+- toBool false: false
+- toBool string: true

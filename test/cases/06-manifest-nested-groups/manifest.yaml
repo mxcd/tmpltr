@@ -1,0 +1,15 @@
+values:
+  - base.yaml
+groups:
+  - name: prod
+    values:
+      - prod.yaml
+    renderings:
+      - template: config.yaml
+        output: prod/config.yaml
+  - name: staging
+    values:
+      - staging.yaml
+    renderings:
+      - template: config.yaml
+        output: staging/config.yaml

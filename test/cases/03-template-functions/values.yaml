@@ -1,0 +1,22 @@
+text: "Hello World"
+paddedText: "  spaced  "
+greeting: "Hello World!"
+emptyString: ""
+missing: null
+enabled: true
+disabled: false
+items:
+  - apple
+  - banana
+  - cherry
+emptyList: []
+emptyMap: {}
+config:
+  key1: value1
+  key2: value2
+number: 42
+numberString: "123"
+floatNumber: 3.14
+boolTrue: true
+boolFalse: false
+boolString: "true"

@@ -1,0 +1,4 @@
+# Service config
+service:
+  name: {{ .Values.service.name }}
+  replicas: {{ .Values.service.replicas }}

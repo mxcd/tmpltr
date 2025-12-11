@@ -1,0 +1,4 @@
+# Application config
+app:
+  name: backend-service
+  port: 8080

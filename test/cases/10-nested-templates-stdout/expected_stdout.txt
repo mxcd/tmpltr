@@ -1,0 +1,9 @@
+# Root level config
+name: my-app
+environment: production# Application config
+app:
+  name: backend-service
+  port: 8080# Service config
+service:
+  name: api-gateway
+  replicas: 3

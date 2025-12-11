@@ -1,0 +1,14 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: myapp-production
+  labels:
+    app: myapp
+    version: 1.2.3
+spec:
+  replicas: 3
+  template:
+    metadata:
+      labels:
+        app: myapp
+        version: 1.2.3

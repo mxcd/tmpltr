@@ -1,0 +1,6 @@
+service:
+  name: my-service
+  namespace: default
+  type: ClusterIP
+  port: 80
+  targetPort: 8080
